@@ -1,0 +1,19 @@
+{
+  "name": "resolvex",
+  "version": "1.0.0",
+  "description": "ResolveX is a futuristic smart city complaint management platform powered by AI. It allows citizens to submit complaints via text, voice, or images, while an agentic AI system automatically categorizes, prioritizes, verifies, and routes them to the appropriate government departments in real time.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
